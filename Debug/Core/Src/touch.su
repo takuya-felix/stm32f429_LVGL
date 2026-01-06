@@ -1,0 +1,10 @@
+../Core/Src/touch.c:31:13:touchReset	24	static
+../Core/Src/touch.c:43:13:fnctCmd	32	static
+../Core/Src/touch.c:65:13:ioAFConfig	32	static
+../Core/Src/touch.c:88:6:readX	32	static
+../Core/Src/touch.c:117:6:readY	32	static
+../Core/Src/touch.c:138:6:readZ	32	static
+../Core/Src/touch.c:151:6:TP_ReadID	32	static
+../Core/Src/touch.c:161:6:TP_Config	24	static
+../Core/Src/touch.c:227:6:TP_GetState	40	static
+../Core/Src/touch.c:270:6:TP_TestRaw	16	static
